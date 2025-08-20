@@ -1,7 +1,7 @@
 import streamlit as st
 
 # 👉 ΒΑΛΕ εδώ το embed URL σου
-PBI_URL = "https://app.powerbi.com/reportEmbed?reportId=69fbe902-b4a5-4a50-8434-613c5d1a931e&autoAuth=true&ctid=54a6385f-8ade-4892-a404-d486b55a6746"
+PBI_URL = "https://app.powerbi.com/reportEmbed?reportId=3e1cd853-4060-45d1-af6f-15a1f4ea2de9&autoAuth=true&ctid=a94d6204-7914-4359-9965-6c9990686591"
 
 st.set_page_config(page_title="Dashboard", layout="wide")
 
@@ -25,3 +25,4 @@ with center:
     </div>
     """
     st.components.v1.html(html, height=int(0.85*1080))
+
